@@ -1,0 +1,1 @@
+R Studio是第三方开发的R使用环境。创始人JJ Allaire。
